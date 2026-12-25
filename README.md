@@ -3,16 +3,28 @@
 Page statique pour `www.reachouttrack.org`, hébergée sur GitHub Pages. Le
 service étant ouvert à tous depuis le 6 octobre 2026 (spec 085), elle renvoie
 vers l'application (`app.reachouttrack.org`) et est conservée comme support de
-la future campagne de communication. Dépôt volontairement autonome : aucun
+la campagne de communication (mini-BD « Chroniques Réseau & Candidatures »). Dépôt volontairement autonome : aucun
 code partagé avec l'application ReachOutTrack.
 
 - `index.html` — la page (autonome, styles inline, indexable)
+- `episodes/` — planches de la mini-BD : `episode-NN.webp` (planche horizontale,
+  2400 × 1056) et `episode-NN-mobile.webp` (cases empilées, 744 × 2280)
 - `CNAME` — domaine custom GitHub Pages
 - `robots.txt` — tout autorisé, pointe vers le sitemap
 - `sitemap.xml` — une seule URL, `https://www.reachouttrack.org/` (identique à
   la balise `canonical` d'`index.html`)
 
 Mise à jour : éditer `index.html`, `git push` → redéploiement Pages en ~1 min.
+
+## Ajouter un épisode
+
+1. Déposer les deux images dans `episodes/` (WebP, quelques centaines de Ko au
+   plus). La version mobile empile les trois cases, sans titre ni pied de planche.
+2. Dans `index.html`, copier un bloc `<article>` en tête de la section
+   `#episodes` (du plus récent au plus ancien) et adapter le titre,
+   l'accroche, les chemins, le texte alternatif (dialogues complets) et le lien
+   vers le post LinkedIn.
+3. Mettre à jour le nombre d'épisodes dans le lien « Découvrir la mini-BD ».
 
 ## Tester en local
 

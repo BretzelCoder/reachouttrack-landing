@@ -60,6 +60,21 @@
       figure img { border-color: rgba(255, 255, 255, .12); }
     }
     figcaption { margin-top: .5rem; font-size: .8rem; opacity: .55; }
+    .episodes { width: 100%; max-width: 960px; margin-top: 3rem; scroll-margin-top: 1.5rem; }
+    .episodes h2 { font-size: 1.3rem; margin: 0 0 .5rem; }
+    .episodes > p { margin: 0 auto; }
+    .episodes article { margin-top: 2rem; }
+    .episodes h3 { font-size: 1.05rem; margin: 0 0 .25rem; }
+    .episodes article p { margin: 0 auto; max-width: 60ch; }
+    .episodes figure { margin-top: 1rem; }
+    .episodes figure a { display: block; border-radius: 10px; }
+    .episodes .post { margin-top: .75rem; font-size: .9rem; }
+    .episodes .post a { color: #5b4bd6; font-weight: 600; }
+    .episodes a:focus-visible { outline: 2px solid #5b4bd6; outline-offset: 2px; }
+    @media (prefers-color-scheme: dark) {
+      .episodes a:focus-visible { outline-color: #b3a9ff; }
+      .episodes .post a { color: #b3a9ff; }
+    }
     footer {
       margin-top: 2.5rem; max-width: 60ch;
       font-size: .8rem; opacity: .65;
@@ -78,6 +93,7 @@
     <a class="secondary" href="https://app.reachouttrack.org/" rel="noopener">Essayer la démo sans compte</a>
   </div>
   <p class="sign-in">Déjà inscrit ? <a href="https://app.reachouttrack.org/sign-in" rel="noopener">Se connecter</a></p>
+  <p class="sign-in"><a href="#episodes">Découvrir la mini-BD : 2 épisodes</a></p>
   <figure>
     <img src="DemoAccueil.png" width="1917" height="1077"
          alt="Aperçu de ReachOutTrack : accueil avec le nombre de candidatures, de contacts et d'entreprises, et la liste des rappels à venir (données de démonstration fictives)." />
@@ -88,6 +104,39 @@
          alt="Aperçu de ReachOutTrack : candidatures en vue kanban, classées par statut de « Repérée » à « Refus » (données de démonstration fictives)." />
     <figcaption>Suivi des candidatures en vue kanban — données de démonstration</figcaption>
   </figure>
+  <section class="episodes" id="episodes" aria-labelledby="episodes-title">
+    <h2 id="episodes-title">Chroniques Réseau &amp; Candidatures</h2>
+    <p>La recherche d'emploi en mini-BD, trois cases par épisode.</p>
+    <!-- Du plus récent au plus ancien. Nouvel épisode : voir README.md. -->
+    <article>
+      <h3>Épisode 2 — Édition spéciale Noël</h3>
+      <p>Une simple enveloppe au pied du sapin : et si c'était le cadeau le plus utile du réveillon ?</p>
+      <figure>
+        <a href="episodes/episode-02.webp">
+          <picture>
+            <source media="(max-width: 640px)" srcset="episodes/episode-02-mobile.webp" width="744" height="2280" />
+            <img src="episodes/episode-02.webp" width="2400" height="1056" loading="lazy"
+                 alt="Planche en trois cases. Case 1, devant le sapin, il reçoit une enveloppe : « Une enveloppe ? Pas de gros paquet cette année ? » Elle répond : « Surprise… C'est utile et gratuit ! » Case 2, l'enveloppe contient une carte ReachOutTrack : « “ReachOutTrack, le CRM gratuit de votre recherche d'emploi”… C'est malin ! » « Souverain et hyper pratique pour suivre ton réseau ! » Case 3 : « Le cadeau le moins cher du réveillon… » « …Et potentiellement celui qui va rapporter le plus en 2027 »" />
+          </picture>
+        </a>
+      </figure>
+      <p class="post"><a href="https://lnkd.in/p/e5UwAkP7" rel="noopener">Voir le post de l'épisode 2 sur LinkedIn</a></p>
+    </article>
+    <article>
+      <h3>Épisode 1 — Le syndrome des notes et tableurs éparpillés</h3>
+      <p>Entre deux versions du même tableur, une relance est passée à la trappe. Il y a plus simple.</p>
+      <figure>
+        <a href="episodes/episode-01.webp">
+          <picture>
+            <source media="(max-width: 640px)" srcset="episodes/episode-01-mobile.webp" width="744" height="2280" />
+            <img src="episodes/episode-01.webp" width="2400" height="1056" loading="lazy"
+                 alt="Planche en trois cases. Case 1, il est perdu devant un tableur : « Attends… suivi-new-bis-4.xlsx, c'est celui avec mes relances de mardi ou de jeudi dernier ? Et cette relance oubliée… » Case 2, elle lui montre ReachOutTrack : « Tu peux suivre tes contacts, tes candidatures et surtout tes relances au même endroit. Et c'est gratuit et sécurisé ! » Case 3, il sourit : « Adieu notes, fichiers et tableurs éparpillés et vive l'efficacité ! » Elle répond : « Bienvenue sur ReachOutTrack. »" />
+          </picture>
+        </a>
+      </figure>
+      <p class="post"><a href="https://lnkd.in/p/e4Fs8kp8" rel="noopener">Voir le post de l'épisode 1 sur LinkedIn</a></p>
+    </article>
+  </section>
   <footer>
     <nav>
       <a href="https://app.reachouttrack.org/resources/legal" rel="noopener">Mentions légales</a>
